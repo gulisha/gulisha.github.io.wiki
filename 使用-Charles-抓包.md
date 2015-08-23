@@ -14,11 +14,11 @@
     [[http://gulisha.github.io/images/wiki/charles/3.png|width=500px]]    
 * 点击后选择 Proxy Settings，配置如下：Port：8888（建议使用8888，避免于其他端口号冲突），打钩 Enable transparent HTTP proxying，点击OK
 
-[[http://gulisha.github.io/images/wiki/charles/4.png|width=250px]]
+[[http://gulisha.github.io/images/wiki/charles/4.png|width=200px]]
 [[http://gulisha.github.io/images/wiki/charles/5.png|width=300px]]
 * 打开网络偏好设置，查看电脑 IP 地址，如下图，我的IP地址是 192.168.2.108
 
-[[http://gulisha.github.io/images/wiki/charles/6.png|width=250px]]
+[[http://gulisha.github.io/images/wiki/charles/6.png|width=200px]]
 [[http://gulisha.github.io/images/wiki/charles/7.png|width=300px]]
 * 开打手机的WiFi设置，手动配置HTTP代理（这里以iOS为例），端口号设置与 Proxy Settings 的 Port 一致即可，IP地址输入自己电脑的IP地址，我的IP地址是 192.168.2.108
 
